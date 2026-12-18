@@ -52,7 +52,7 @@
 <main>
   <a class="back" href="../">← Retour à l'index juridique</a>
   <h1>Politique de confidentialité</h1>
-  <p class="meta">Version 2.2 · Dernière mise à jour 2026-12-13</p>
+  <p class="meta">Version 2.3 · Dernière mise à jour 2026-12-18</p>
   <h2>1. Informations que nous collectons</h2>
   <p>HVAC-R Pulse collecte les données minimales suivantes afin d'améliorer nos services :
 
@@ -60,13 +60,20 @@
 - Statistiques d'utilisation (changements d'écran, fréquence d'utilisation des fonctions, réussite ou échec d'un achat ou d'une restauration Pro — sans données de paiement)
 - Journaux de plantage (informations techniques en cas d'erreur)
 
-Cette collecte est désactivée tant que vous ne l'activez pas, et vous pouvez la désactiver à tout moment dans Réglages &gt; Confidentialité.
+Les statistiques d'utilisation et les journaux de plantage ne sont pas collectés tant que vous ne les activez pas, et vous pouvez les désactiver à tout moment dans Réglages &gt; Confidentialité. Les informations de la rubrique « Envoyé au démarrage de l'application » ci-dessous font exception : l'application en a besoin pour fonctionner, elles sont donc envoyées à chaque démarrage.
 
 Nous ne collectons ni votre nom, ni votre adresse e-mail, ni vos informations de compte.
 
+Envoyé au démarrage de l'application :
+
+- Configuration à distance (Firebase Remote Config) : pour fournir les avis de mise à jour obligatoire et les réglages du modèle d'IA, votre identifiant d'installation Firebase, votre pays, votre langue, votre fuseau horaire, la version du système d'exploitation ainsi que le nom et la version de l'application sont envoyés à Google.
+- Contrôle d'intégrité de l'application (Firebase App Check) : pour bloquer les copies falsifiées de l'application, des informations sur l'appareil (modèle, fabricant, système d'exploitation) et un jeton d'intégrité sont envoyés à Google. Android utilise Google Play Integrity ; iOS utilise Apple DeviceCheck.
+
+Ces informations ne sont pas utilisées à des fins publicitaires ni pour établir des profils d'utilisateurs.
+
 Données qui restent sur votre appareil : les clients, sites, équipements, mesures, photos ou notes vocales que vous saisissez sont enregistrés sur cet appareil et ne nous sont pas transmis.
 
-Seules cinq choses peuvent quitter l'appareil :
+En dehors des informations ci-dessus, seules cinq choses peuvent quitter l'appareil :
 
 - Saisie vocale : lorsque vous dictez une mesure, l'audio est transmis au service de reconnaissance vocale de l'appareil, qui peut le transcrire sur les serveurs de l'éditeur du système d'exploitation. L'application ne conserve pas l'enregistrement.
 - Résumé par IA (désactivé par défaut) : si vous saisissez votre propre clé d'API Anthropic, les relevés actuels du système (pressions, températures, surchauffe/sous-refroidissement et fluide frigorigène) sont envoyés à api.anthropic.com.
@@ -90,10 +97,12 @@ Les données collectées ne sont pas utilisées à des fins publicitaires ni pou
 
 Les enregistrements sont supprimés lorsque vous les supprimez ou lorsque vous supprimez votre compte. L'application ne fait pas expirer les enregistrements automatiquement en arrière-plan : les durées ci-dessus indiquent combien de temps un enregistrement peut être conservé, et non un compte à rebours qui l'efface à votre place.</p>
   <h2>4. Services tiers</h2>
-  <p>Les données de plantage et d'analyse sont traitées par les services tiers suivants :
+  <p>Les services Google Firebase suivants traitent des données :
 
 - Firebase Crashlytics (Google) : collecte et analyse des rapports de plantage
 - Firebase Analytics (Google) : collecte des statistiques d'utilisation de l'application
+- Firebase Remote Config (Google) : fourniture des avis de mise à jour obligatoire et des réglages du modèle d'IA. Fonctionne au démarrage de l'application
+- Firebase App Check (Google) : blocage des copies falsifiées de l'application. Fonctionne au démarrage de l'application
 
 Politique de confidentialité de Google : <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
 

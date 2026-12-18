@@ -52,7 +52,7 @@
 <main>
   <a class="back" href="../">← Zurück zur Rechtsdokumenten-Übersicht</a>
   <h1>Datenschutzerklärung</h1>
-  <p class="meta">Version 2.2 · Zuletzt aktualisiert 2026-12-13</p>
+  <p class="meta">Version 2.3 · Zuletzt aktualisiert 2026-12-18</p>
   <h2>1. Welche Informationen wir erfassen</h2>
   <p>HVAC-R Pulse erhebt die folgenden minimalen Daten zur Verbesserung unserer Dienste:
 
@@ -60,13 +60,20 @@
 - App-Nutzungsstatistiken (Bildschirmwechsel, Häufigkeit der Funktionsnutzung, ob ein Pro-Kauf oder eine Wiederherstellung gelang oder scheiterte — ohne Zahlungsdaten)
 - Absturzprotokolle (technische Informationen bei App-Fehlern)
 
-Diese Erhebung ist deaktiviert, bis Sie sie einschalten, und Sie können sie jederzeit unter Einstellungen &gt; Datenschutz wieder ausschalten.
+Nutzungsstatistiken und Absturzprotokolle werden erst erhoben, wenn Sie sie einschalten, und Sie können sie jederzeit unter Einstellungen &gt; Datenschutz wieder ausschalten. Ausgenommen sind die unten unter „Beim App-Start gesendet“ genannten Informationen: Die App braucht sie, um zu funktionieren, daher werden sie bei jedem Start gesendet.
 
 Wir erheben weder Ihren Namen noch Ihre E-Mail-Adresse oder Kontodaten.
 
+Beim App-Start gesendet:
+
+- Remote-Konfiguration (Firebase Remote Config): Um Hinweise auf Pflicht-Updates und KI-Modelleinstellungen bereitzustellen, werden Ihre Firebase-Installations-ID, Land, Sprache, Zeitzone, Betriebssystemversion sowie App-Name und -Version an Google gesendet.
+- App-Integritätsprüfung (Firebase App Check): Um manipulierte Kopien der App zu blockieren, werden Geräteinformationen (Modell, Hersteller, Betriebssystem) und ein Integritätstoken an Google gesendet. Android nutzt Google Play Integrity, iOS nutzt Apple DeviceCheck.
+
+Diese Informationen werden weder für Werbung noch für Nutzerprofile verwendet.
+
 Daten, die auf Ihrem Gerät bleiben: Alle von Ihnen erfassten Kunden, Standorte, Anlagen, Messwerte, Fotos oder Sprachnotizen werden auf diesem Gerät gespeichert und nicht an uns übermittelt.
 
-Nur fünf Dinge können das Gerät verlassen:
+Neben den oben genannten Informationen können nur fünf Dinge das Gerät verlassen:
 
 - Spracheingabe: Wenn Sie einen Messwert diktieren, wird das Audio an den Spracherkennungsdienst des Geräts übergeben, der es auf den Servern des Betriebssystemanbieters transkribieren kann. Die App speichert die Aufnahme nicht.
 - KI-Zusammenfassung (standardmäßig aus): Wenn Sie Ihren eigenen Anthropic-API-Schlüssel hinterlegen, werden die aktuellen Anlagenmesswerte (Drücke, Temperaturen, Überhitzung/Unterkühlung und Kältemittel) an api.anthropic.com gesendet.
@@ -90,10 +97,12 @@ Erfasste Daten werden nicht zu Werbezwecken und nicht zur Profilbildung von Nutz
 
 Datensätze werden entfernt, wenn Sie sie löschen oder Ihr Konto löschen. Die App lässt Datensätze derzeit nicht automatisch im Hintergrund verfallen. Die obigen Fristen beschreiben daher, wie lange ein Datensatz aufbewahrt werden darf, und nicht einen Countdown, der ihn für Sie löscht.</p>
   <h2>4. Drittanbieterdienste</h2>
-  <p>Absturz- und Analysedaten werden über die folgenden Drittanbieterdienste verarbeitet:
+  <p>Die folgenden Google-Firebase-Dienste verarbeiten Daten:
 
 - Firebase Crashlytics (Google): Erfassung und Analyse von Absturzberichten
 - Firebase Analytics (Google): Erfassung von App-Nutzungsstatistiken
+- Firebase Remote Config (Google): Bereitstellung von Hinweisen auf Pflicht-Updates und KI-Modelleinstellungen. Läuft beim App-Start
+- Firebase App Check (Google): Blockieren manipulierter App-Kopien. Läuft beim App-Start
 
 Google-Datenschutzerklärung: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
 

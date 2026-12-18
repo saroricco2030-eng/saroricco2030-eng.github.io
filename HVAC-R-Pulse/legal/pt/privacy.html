@@ -52,7 +52,7 @@
 <main>
   <a class="back" href="../">← Voltar ao índice jurídico</a>
   <h1>Política de privacidade</h1>
-  <p class="meta">Versão 2.2 · Última atualização 2026-12-13</p>
+  <p class="meta">Versão 2.3 · Última atualização 2026-12-18</p>
   <h2>1. Informação que recolhemos</h2>
   <p>A HVAC-R Pulse recolhe os seguintes dados mínimos para melhorar os nossos serviços:
 
@@ -60,13 +60,20 @@
 - Estatísticas de utilização (transições de ecrã, frequência de utilização de funcionalidades, resultado de uma compra ou restauro do Pro — sem dados de pagamento)
 - Registos de falhas (informação técnica quando ocorre um erro)
 
-Esta recolha está desativada até que a ative e pode desativá-la novamente a qualquer momento em Definições &gt; Privacidade.
+As estatísticas de utilização e os registos de falhas não são recolhidos até que os ative e pode desativá-los novamente a qualquer momento em Definições &gt; Privacidade. As informações em «Enviado ao iniciar a aplicação», abaixo, são a exceção: a aplicação precisa delas para funcionar, por isso são enviadas sempre que é iniciada.
 
 Não recolhemos o seu nome, endereço de e-mail ou dados de conta.
 
+Enviado ao iniciar a aplicação:
+
+- Configuração remota (Firebase Remote Config): para disponibilizar avisos de atualização obrigatória e as definições do modelo de IA, são enviados à Google o seu ID de instalação do Firebase, país, idioma, fuso horário, versão do sistema operativo e o nome e a versão da aplicação.
+- Verificação de integridade da aplicação (Firebase App Check): para bloquear cópias adulteradas da aplicação, são enviados à Google informações do dispositivo (modelo, fabricante, sistema operativo) e um token de integridade. O Android utiliza o Google Play Integrity; o iOS utiliza o Apple DeviceCheck.
+
+Estas informações não são utilizadas para publicidade nem para criar perfis de utilizador.
+
 Dados que permanecem no seu dispositivo: os clientes, locais, equipamentos, medições, fotografias ou notas de voz que introduzir são guardados neste dispositivo e não nos são enviados.
 
-Apenas cinco coisas podem sair do dispositivo:
+Além das informações acima, apenas cinco coisas podem sair do dispositivo:
 
 - Introdução por voz: ao ditar uma medição, o áudio é entregue ao serviço de reconhecimento de voz do próprio dispositivo, que pode transcrevê-lo nos servidores do fornecedor do sistema operativo. A aplicação não guarda a gravação.
 - Resumo com IA (desativado por predefinição): se introduzir a sua própria chave de API da Anthropic, as leituras atuais do sistema (pressões, temperaturas, sobreaquecimento/subarrefecimento e refrigerante) são enviadas para api.anthropic.com.
@@ -90,10 +97,12 @@ Os dados recolhidos não são utilizados para fins publicitários nem para a cri
 
 Os registos são removidos quando os elimina ou quando elimina a sua conta. A aplicação não faz expirar registos automaticamente em segundo plano, pelo que os prazos acima indicam durante quanto tempo um registo pode ser mantido, e não uma contagem decrescente que o apaga por si.</p>
   <h2>4. Serviços de terceiros</h2>
-  <p>Os dados de falhas e de análise são processados através dos seguintes serviços de terceiros:
+  <p>Os seguintes serviços Google Firebase processam dados:
 
 - Firebase Crashlytics (Google): recolha e análise de relatórios de falhas
 - Firebase Analytics (Google): recolha de estatísticas de utilização da aplicação
+- Firebase Remote Config (Google): disponibilização de avisos de atualização obrigatória e das definições do modelo de IA. Funciona ao iniciar a aplicação
+- Firebase App Check (Google): bloqueio de cópias adulteradas da aplicação. Funciona ao iniciar a aplicação
 
 Política de Privacidade da Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
 

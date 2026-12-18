@@ -52,7 +52,7 @@
 <main>
   <a class="back" href="../">← Torna all'indice legale</a>
   <h1>Informativa sulla privacy</h1>
-  <p class="meta">Versione 2.2 · Ultimo aggiornamento 2026-12-13</p>
+  <p class="meta">Versione 2.3 · Ultimo aggiornamento 2026-12-18</p>
   <h2>1. Informazioni che raccogliamo</h2>
   <p>HVAC-R Pulse raccoglie i seguenti dati minimi per migliorare i nostri servizi:
 
@@ -60,13 +60,20 @@
 - Statistiche d'uso dell'app (cambi di schermata, frequenza d'uso delle funzioni, esito di un acquisto o ripristino Pro — senza dati di pagamento)
 - Log di crash (informazioni tecniche in caso di errore)
 
-Questa raccolta è disattivata finché non la attivi e puoi disattivarla di nuovo in qualsiasi momento in Impostazioni &gt; Privacy.
+Le statistiche d'uso e i log di crash non vengono raccolti finché non li attivi e puoi disattivarli di nuovo in qualsiasi momento in Impostazioni &gt; Privacy. Fanno eccezione le informazioni indicate sotto «Inviato all'avvio dell'app»: l'app ne ha bisogno per funzionare, quindi vengono inviate a ogni avvio.
 
 Non raccogliamo il tuo nome, indirizzo e-mail o dati dell'account.
 
+Inviato all'avvio dell'app:
+
+- Configurazione remota (Firebase Remote Config): per fornire gli avvisi di aggiornamento obbligatorio e le impostazioni del modello IA, vengono inviati a Google l'ID di installazione Firebase, paese, lingua, fuso orario, versione del sistema operativo e nome e versione dell'app.
+- Controllo di integrità dell'app (Firebase App Check): per bloccare copie manomesse dell'app, vengono inviati a Google le informazioni sul dispositivo (modello, produttore, sistema operativo) e un token di integrità. Android usa Google Play Integrity; iOS usa Apple DeviceCheck.
+
+Queste informazioni non vengono usate per pubblicità né per creare profili utente.
+
 Dati che restano sul dispositivo: clienti, siti, apparecchiature, misure, foto o note vocali che inserisci sono salvati su questo dispositivo e non ci vengono inviati.
 
-Solo cinque cose possono lasciare il dispositivo:
+Oltre alle informazioni sopra indicate, solo cinque cose possono lasciare il dispositivo:
 
 - Inserimento vocale: quando detti una misura, l'audio viene passato al servizio di riconoscimento vocale del dispositivo, che può trascriverlo sui server del fornitore del sistema operativo. L'app non conserva la registrazione.
 - Riepilogo IA (disattivato per impostazione predefinita): se inserisci la tua chiave API Anthropic, le letture attuali dell'impianto (pressioni, temperature, surriscaldamento/sottoraffreddamento e refrigerante) vengono inviate a api.anthropic.com.
@@ -90,10 +97,12 @@ I dati raccolti non sono utilizzati per finalità pubblicitarie né per la profi
 
 I registri vengono rimossi quando li elimini o quando elimini il tuo account. L'app al momento non fa scadere i registri automaticamente in background: i periodi indicati sopra descrivono per quanto tempo un registro può essere conservato, non un conto alla rovescia che lo cancella al posto tuo.</p>
   <h2>4. Servizi di terze parti</h2>
-  <p>I dati di crash e analisi sono trattati tramite i seguenti servizi di terze parti:
+  <p>I seguenti servizi Google Firebase trattano dati:
 
 - Firebase Crashlytics (Google): raccolta e analisi dei rapporti di crash
 - Firebase Analytics (Google): raccolta delle statistiche di utilizzo dell'app
+- Firebase Remote Config (Google): invio degli avvisi di aggiornamento obbligatorio e delle impostazioni del modello IA. Funziona all'avvio dell'app
+- Firebase App Check (Google): blocco delle copie manomesse dell'app. Funziona all'avvio dell'app
 
 Informativa sulla privacy di Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
 

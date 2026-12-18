@@ -52,7 +52,7 @@
 <main>
   <a class="back" href="../">← Back to legal index</a>
   <h1>Privacy Policy</h1>
-  <p class="meta">Version 2.2 · Last updated 2026-12-13</p>
+  <p class="meta">Version 2.3 · Last updated 2026-12-18</p>
   <h2>1. Information We Collect</h2>
   <p>HVAC-R Pulse collects the following minimal data to improve our services:
 
@@ -60,13 +60,20 @@
 - App usage statistics (screen transitions, feature usage frequency, whether a Pro purchase or restore succeeded or failed — no payment details)
 - Crash logs (technical information when app errors occur)
 
-This collection is off until you turn it on, and you can turn it back off at any time in Settings &gt; Privacy.
+Usage statistics and crash logs are not collected until you turn them on, and you can turn them back off at any time in Settings &gt; Privacy. The information under "Sent when the app starts" below is the exception: the app needs it to work, so it is sent whenever the app starts.
 
 We do not collect your name, email address, or account details.
 
+Sent when the app starts:
+
+- Remote Config (Firebase): to deliver required-update notices and AI model settings, your Firebase installation ID, country, language, time zone, OS version, and app name and version are sent to Google.
+- App integrity check (Firebase App Check): to block tampered copies of the app, device information (model, manufacturer, OS) and an integrity token are sent to Google. Android uses Google Play Integrity; iOS uses Apple DeviceCheck.
+
+This information is not used for advertising or user profiling.
+
 Data that stays on your device: any customer, site, equipment, measurement, photo, or voice note you enter is stored on this device and is not sent to us.
 
-Five things can leave the device, and only these:
+Beyond the information above, five things can leave the device, and only these:
 
 - Voice entry: when you dictate a measurement, the audio is handed to your device's own speech service, which may transcribe it on the operating-system vendor's servers. The app does not keep the recording.
 - AI summary (off by default): if you enter your own Anthropic API key, the current system readings (pressures, temperatures, superheat/subcool and refrigerant) are sent to api.anthropic.com.
@@ -90,10 +97,12 @@ Collected data is not used for advertising purposes and is not used for user pro
 
 Records are removed when you delete them or delete your account. The app does not currently expire records automatically in the background, so the periods above describe how long a record may be kept, not a countdown that erases it for you.</p>
   <h2>4. Third-Party Services</h2>
-  <p>Crash and analytics data is processed through the following third-party services:
+  <p>The following Google Firebase services process data:
 
 - Firebase Crashlytics (Google): Crash report collection and analysis
 - Firebase Analytics (Google): App usage statistics collection
+- Firebase Remote Config (Google): Delivers required-update notices and AI model settings. Runs when the app starts
+- Firebase App Check (Google): Blocks tampered copies of the app. Runs when the app starts
 
 Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
 
